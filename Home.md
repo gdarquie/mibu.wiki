@@ -36,7 +36,7 @@ fictio propose se concentre autour des pistes suivantes :
 - la gestion des personnages
 - un système de gestion de plan et des parties du récit
 - la création de cartes
-- la génération automatique de routines (et de personnages)
+- la [génération automatique de routines](https://github.com/gdarquie/mibu/wiki/Langage) (et de personnages)
 - le monitoring de l'activité d'écriture par le biais de stats et de visualisations
 
 ## Description technique
