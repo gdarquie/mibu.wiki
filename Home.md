@@ -1,8 +1,12 @@
 ## Le projet
 
-Mibu est l'Api du projet fictio qui sera prochainement déployé.
+Mibu est l'Api du projet fictio.
 
 Le projet fictio vise à développer une suite d'outils dédiés à l'écriture de fictions qui tirent profit des nouvelles possibilités offertes par les langages web contemporains : déplacer l'écriture avec le numérique.
+
+Le projet commencé en début 2018 est en cours de développement, vous pouvez suivre dans ce dépôt le travail réalisé sur son API avec le repository mibu. 
+
+Ce travail n'est pas publié.
 
 ## Structure du projet
 
