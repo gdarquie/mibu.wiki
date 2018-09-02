@@ -14,7 +14,7 @@ La première mission du projet consiste à mettre en place un dispositif qui don
 
 Le second objectif vise à proposer le plus de pistes d'innovations possibles en développant des fonctionnalités autour de points spécifiques comme la génération automatique de routines, la géolocalisation des items d'une fiction, etc. 
 
-## Le cœur du SI
+## Le cœur du projet
 
 Le noyau dur du système d'information propose de créer des fictions pour des inscrits. Un utilisateur peut créer plusieurs fictions.
 
