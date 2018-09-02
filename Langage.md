@@ -1,5 +1,5 @@
-#La reconnaissance des items 
+# La reconnaissance des items 
 
-##Objectif
+## Objectif
 
 Proposer un langage pour l'écriture de fictions
