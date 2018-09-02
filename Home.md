@@ -57,7 +57,7 @@ A la fin, les avancées et la description du projet finissent par se rattraper e
 ### La technique comme contrainte positive
 
 Ce point repose autour des concepts suivants :
-- la contrainte peut être utilisée comme une source d'inspiration et un moteur pour la création (c'est ce qu'à pu faire dans le passé l'OULIPO par exemple)
+- la contrainte peut être utilisée comme une source d'inspiration et un moteur pour la création (c'est ce qu'à pu faire dans le passé l'OULIPO par exemple). Nous appliquons ce principe à la conception en nous servant ponctuellement de limitations repérées, qu'elles soient techniques ou de ressources.
 - le code d'abord : le codage alimente la conception et l'oriente ; au fil du code, des pistes sont découvertes qui enrichissent les spécifications, si quelque chose est trop compliqué à implémenter techniquement, il est mis de côté ou remplacé, nous jouons avec le code pour essayer d'aller dans son sens, nous nous appuyons sur les bonnes pratiques pour proposer une nouvelle façon d'écrire pertinente en adéquation avec les standards d'aujourd'hui.
 
 Un trello est disponible pour suivre les avancées du projet : [https://trello.com/b/RnuVw84f/fictio](https://trello.com/b/RnuVw84f/fictio). Il est pour l'instant en accès restreint, mais n'hésitez pas à me contacter pour en savoir plus.
