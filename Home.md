@@ -16,6 +16,16 @@ Le second objectif vise à proposer le plus de pistes d'innovations possibles en
 
 ## Le cœur du SI
 
+Le noyau dur du système d'information propose de créer des fictions pour des inscrits. Un utilisateur peut créer plusieurs fictions.
+
+Autour de chaque fiction, s'articulent plusieurs items :
+- les personnages
+- les évènements
+- (les lieux)
+
+En plus de la fiction, les concepts clés sont les suivants : 
+- les parties
+- les textes 
 
 ## Les fonctionnalités clés 
 
@@ -24,7 +34,7 @@ fictio propose se concentre autour des pistes suivantes :
 - la gestion des personnages
 - un système de gestion de plan et des parties du récit
 - la création de cartes
-- la génération automatique (de personnages et de routines)
+- la génération automatique de routines (et de personnages)
 - le monitoring de l'activité d'écriture par le biais de stats et de visualisations
 
 ## Description technique
