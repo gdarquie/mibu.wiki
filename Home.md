@@ -20,6 +20,12 @@ Le second objectif vise à proposer le plus de pistes d'innovations possibles en
 ## Les fonctionnalités clés 
 
 fictio propose se concentre autour des pistes suivantes :
+- la reconnaissance des items de la fiction dans le contenu du texte
+- la gestion des personnages
+- un système de gestion de plan et des parties du récit
+- la création de cartes
+- la génération automatique (de personnages et de routines)
+- le monitoring de l'activité d'écriture par le biais de stats et de visualisations
 
 ## Description technique
 
